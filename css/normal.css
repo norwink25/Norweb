@@ -122,7 +122,7 @@ text-align: center;
 .hobbytitel, .Kaartentitel {
 
   font-size: 1.3em;
- text-shadow: 0 0 15px antiquewhite;
+  text-shadow: 0 0 15px antiquewhite;
 
 }
 
@@ -144,9 +144,7 @@ text-align: center;
   margin-bottom: 30px;
   font-size: clamp(16px, 1.5vw, 21px);
 
-
 }
-
 
 img {
   max-width: 60%;

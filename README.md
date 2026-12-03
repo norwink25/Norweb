@@ -1,7 +1,30 @@
 Logboek Norwin - Het web is voor iedereen - Blok 2
 
+Ik heb het practicum over grid-areas gedaan met de tompoucen. Door mijn code te vergelijken met die van de docent toen het niet lukte, snap ik nu veel beter hoe grid-kolommen en rijen per schermgrootte veranderen. Ik heb vooral geleerd van grid-template-columns, grid-template-rows en min/max-content.
+
+Check-out:
+
+1. Een wireflow is een combinatie van een flowchart en wireframe, waarbij je de route van een website bepaald met de details van een wireframe. Je ziet wat er gebeurd wanneer je een actie verricht zoals op een knop klikt of op iets zoekt.
+2. Fake urgency:  "Bestel vóór Sinterklaas" "Bestel binnen 3 uur 38 minuten voor snelle levering"
+Fake scarcity: "Nog 2 over.."
+Geforceerd een account moeten aanmaken, je kan niet bestellen als je geen account aanmaakt of inlogt
+
+
+
+
+Vandaag hebben we geleerd over hoe beperkingen invloed hebben op webgebruik. Door ons letterlijk in te leven via een parkinson-trilapparaat om het te simuleren kan je je goed inleven in een persoon met een beperking. Hierna gingen we aan de slag met screenreaders en hebben we wederom ervaren hoe het is om deze te gebruiken. Vervolgens heb ik een cheat-sheet gemaakt om een screenreader te gebruiken. Die staat hieronder als image.
+
+![Schetsles1](images/huiswerk/Voiceoverspiekbriefje.HEIC)
+
+
+Check-out:
+
+1. Het is een element die een groot deel van de website dicteert zoals header of main.
+2. Een header element heeft vaak een eigen stijl, zoals h1 en h2 meerdere keren gebruiken voor dezelde soort titels in de site. Het meest is semantisch is als je ze groepeert en bijvoorbeeld meerdere keren h2 gebruikt.
+3. Ik wist dit grootendeels al, maar nu ben ik nog voorzichtiger/oplettender met cookies accepteren dan ik al was omdat ik niet teveel achter wil laten op het web.
 
 Check-Out:
+
 
 1. Een website wordt lelijk als je geen aandacht besteedt aan scaling en grids, waardoor de website vreemd eruit gaat zien als je een ander apparaat gebruikt.
 
@@ -31,10 +54,10 @@ Variatie in foto’s, een collectie met foto’s van reizen.
 
 Ik wil een specifiek verhaal vertellen via de foto’s met het hoofddoel om anderen te inspireren om ook op avontuur te gaan en fotografie op te pakken. Ook wil ik als er een leuk verhaal achter de foto zit deze meegeven aan de bezoeker.
 
-Ik wil mijn Digital Garden laten gaan over fotografie
+"Ik wil mijn Digital Garden laten gaan over fotografie
 en wil dat laten zien door mijn eigen foto’s en verhalen aan content te tonen. 
 Ik begin met een stukje eigen content over waarom ik fotografie leuk vind . 
-Als het begin is gemaakt kan ik mijn Garden verder uitbreiden door nieuwe reizen, foto’s en verhalen toe te voegen.
+Als het begin is gemaakt kan ik mijn Garden verder uitbreiden door nieuwe reizen, foto’s en verhalen toe te voegen."
 
 Ik heb het practicum over gradients gevolgd om beter te snappen hoe die werken. Het invullen van kleuren zal bepalen hoe de gradient verloopt. Je kan de gradient ook een bepaalde hoek geven door bijvoorbeeld 45deg in te vullen. Ook is het mogelijk om een harde lijn/overgang tussen kleuren door bijvoorbeeld red 75% in te voeren en dan blue 76%. Zo is het een harde overgang in plaats van een vloeiende kleurovergang.
 
@@ -47,15 +70,17 @@ Ik heb het practicum over light en darkmode gedaan en geleerd hoe je de stijl ka
 Voor mij is een website webby als het de informatie op een toegankelijke maar toch creatieve manier levert. Het moet zo vormgegeven zijn dat de gebruiker zonder al teveel zoeken de hele website kan navigeren. Het inspireert me als een website uniek is voor die persoon, maar toch duidelijk genoeg is om de gebruiker optimaal alles te laten zien wat de website te bieden heeft.
 
 Een digital garden is een eigen omgeving die helemaal vrij is voor eigen creativiteit en stijl. Het hoeft niet perse te voldoen aan de standaard conventies van een website van bijvoorbeeld een bedrijf met winstdoelen. Het mag in je eigen unieke stijl worden gemaakt. 
+
 We hebben in de klas in groepen allemaal een artikel gelezen over digital gardens en meningen erover. De visie in veel van de teksten kwam neer op een vrije omgeving die losstaat van grote techplatformen als Instagram en X. Het moet openstaan voor toevoegingen, feedback en moet net als een tuin steeds door kunnen groeien. Zo kan het internet een plek worden waar mensen ook hun eigen dingen creeeren om zichzelf uit te drukken en niet allemaal meegaan in de huidige staat van het internet, die ze als minder creatief en persoonlijk zien.
 
 
 
-Ik heb in de klas geleerd waarom schetsen belangrijk zijn en hoe een goede schets eruit hoort te zien. 
-![Schetsles1](images/huiswerk/Schetsopdracht.HEIC)
-![Schetsles2](images/huiswerk/Schetsopdracht2.HEIC)
-![Schetsles3](images/huiswerk/Schetsopdracht3.HEIC)
-![Schetsles4](images/huiswerk/Schetsopdracht4.HEIC)
+Ik heb in de klas geleerd waarom schetsen belangrijk zijn en hoe een goede schets eruit hoort te zien.
+
+![Schetsles1](images/huiswerk/Schetsopdracht1.jpeg)
+![Schetsles2](images/huiswerk/Schetsopdracht2.jpeg)
+![Schetsles3](images/huiswerk/Schetsopdracht3.jpeg)
+![Schetsles4](images/huiswerk/Schetsopdracht4.jpeg)
 
 Ik heb geleerd hoe je in css door fonts allerlei creatieve dingen kan maken, zoals de letters een shadow geven voor meer diepte of een gloeiend effect.
 

@@ -23,6 +23,9 @@
 html {
   color-scheme: light dark;
   scroll-behavior: smooth;
+
+  --background: light-dark(antiquewhite, #1A0129);
+  --color: light-dark(black, white);
 }
 
 /**************************
@@ -35,33 +38,26 @@ html {
   box-sizing: border-box;
 }
 
-.sitetitel h1 {
-  text-shadow: 0 0 15px antiquewhite;
-}
-
-.titelsubtekst p{
-  text-shadow: 0 0 15px antiquewhite;
-}
 
 .sitetitel{
 font-size: 1em;
 max-width: 800px;
 text-align: center;
 margin: 0 auto;
+color: var(--color);
 }
 
 .titelsubtekst {
 font-size: 1em;
 text-align: center;
 margin: 0 auto;
-text-shadow: 0 0 15px antiquewhite;
+color: var(--color);
 }
 
-.h1, h2, h3{
+h1, h2, h3 {
 
-font-size: 2em;
+font-size: 1.5em;
 text-align: center;
-
 }
 
 
@@ -156,18 +152,28 @@ body {
     font-family: "Pokemon GB";
     letter-spacing: 1%;
     color: black;
-  
+    background-color: var(--background);
 
-    background-image: url("../images/plaatjesvoorsite/Achtergrond.jpg");
-    background-size: 90% auto;
-    background-repeat: no-repeat;
-    background-position: top center;
-    
+    background-size: 100% auto;
+    background-repeat: repeat;
+
+  
     margin: 0;
     width: 100%;
     overflow-x: hidden;
 }
 
+@media (prefers-color-scheme: light) {
+  body {
+    background-image: url("../images/plaatjesvoorsite/Achtergrond.jpg");
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-image: url("../images/plaatjesvoorsite/Achtergrond2.jpg");
+  }
+}
 
 /**************************
 * MARK: Header
@@ -202,7 +208,7 @@ header {
 **************************/
 
 footer {
-
+color: white;
 }
 
 /**************************
@@ -215,14 +221,12 @@ text-align: left;
 margin-left: 10%;
 margin-right: 10%;
 background-repeat: no-repeat;
-background-size: 100%;
 background-position: center;
-background-color: antiquewhite;
+background-color: var(--background);
 
-width: min(90%, 1100px);
+width: min(95%, 1100px);
 margin: 0 auto;
 padding: 20px;
-border: 20px;
 
 }
 
@@ -233,6 +237,7 @@ border: 20px;
   gap: 20px;
   background-color: antiquewhite;
   padding: 20px;
+
 }
 
 .kaartgrid img {
@@ -241,7 +246,52 @@ border: 20px;
   align-content: center;
 }
 
+form {
+ max-width: 30em;
+}
 
+label {
+ display: grid;
+}
+
+label:has(input[type="checkbox"]) {
+ display: flex;
+}
+
+textarea {
+ field-sizing: content;
+ min-height: 10lh;
+ padding:  1em;
+ caret-color: White;
+}
+
+input, textarea {
+ font: inherit;
+ background-color: White;
+}
+
+fieldset {
+ border: none;
+ padding: 1em;
+ background: White;
+ margin-block-end: 1em;
+}
+
+legend {
+    background: inherit;
+    width: 100%;
+    margin: 0 -1em;
+    padding: .5em 1em 0;
+    font-weight: bold;
+}
+
+input:valid:focus,
+textarea:valid:focus{
+    outline: .2em solid var(--highlight-valid);
+}
+fieldset:valid {
+    background: var(--bg-valid);
+}
 
 
 

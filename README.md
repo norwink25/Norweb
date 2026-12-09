@@ -1,5 +1,15 @@
 Logboek Norwin - Het web is voor iedereen - Blok 2
 
+
+
+Aria-label kan gebruikt worden als onzichtbaar tekstlabel in code waarmee screenreaders kunnen voorlezen wat een knop of element zonder zichtbare tekst doet. Dit kan je gebruiken wanneer er bijvoorbeeld twee keer dezelfde titel gebruikt is.
+
+Ik heb in de les de website van Elvan getest. De screenreader werkt goed maar skipt het stuk over "Wat kun je van gamen leren?" Als dit wordt opgelost werkt de site redelijk met een screenreader. Een aantal dingen moeten nog gefixt worden in de volgorde en of de screenreader een hele tekst leest of ieder woord individueel.
+
+Ik heb de light en darkmode toegevoegd. Als je nu in light mode zit, zal het Pokémon dorp een dagversie tonen. Bij dark mode wordt dit een dorp in de nacht. Ik heb dit gedaan via media queries.
+
+In de les kregen we wat feedback over waar we nu aandacht moeten besteden. Ik moet wat meer letten op weergave van de kaarten en of het toegankelijk is met een screenreader, kleurenblindheid etc. Daarnaast moet ik nog wat aandacht besteden aan light en darkmode. Een idee: Het maken van een andere stijl bij light en darkmode, bijvoorbeeld een andere wereld in Pokémon of een dag en nachtmodus waarbij de achtergrond ineens nacht wordt. Ook kan ik bij de donkere modus dark type Pokémon gebruiken omdat die goed passen bij een donkere/duistere stijl.
+
 Ik heb het practicum over grid-areas gedaan met de tompoucen. Door mijn code te vergelijken met die van de docent toen het niet lukte, snap ik nu veel beter hoe grid-kolommen en rijen per schermgrootte veranderen. Ik heb vooral geleerd van grid-template-columns, grid-template-rows en min/max-content.
 
 Check-out:
@@ -11,11 +21,11 @@ Geforceerd een account moeten aanmaken, je kan niet bestellen als je geen accoun
 
 
 
-
 Vandaag hebben we geleerd over hoe beperkingen invloed hebben op webgebruik. Door ons letterlijk in te leven via een parkinson-trilapparaat om het te simuleren kan je je goed inleven in een persoon met een beperking. Hierna gingen we aan de slag met screenreaders en hebben we wederom ervaren hoe het is om deze te gebruiken. Vervolgens heb ik een cheat-sheet gemaakt om een screenreader te gebruiken. Die staat hieronder als image.
 
-![Schetsles1](images/huiswerk/Voiceoverspiekbriefje.HEIC)
+![Schetsles1](images/huiswerk/Screenreader.jpeg) 
 
+We zijn begonnen aan een formulier maken voor op de site. Wat ik heb geleerd in de les is semantische html structuur. Wat ik vooral leerde is dat hoofdstukken
 
 Check-out:
 

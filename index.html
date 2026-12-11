@@ -34,7 +34,7 @@
       
       </nav>
       
-      <nav class="pokemon-menu">
+      <nav class="Hoofdmenu">
 
   <ul>
 
@@ -54,37 +54,37 @@
 
       <article>
 
-      <nav class="hobbytitel">
+      <div class="hobbytitel">
 
-        <h2 id="hobby">Pokémon als hobby</h2>
+        <h2 id="hobby" tabindex="-1">Pokémon als hobby</h2>
 
-      </nav>
+      </div>
 
-        <nav class="hobbytekst">
+        <div class="hobbytekst" tabindex="-1">
 
         <p>Het is een hobby die ik al een lange tijd heb. Ik heb toen ik jong was veel
           de Pokémon games gespeeld op oude Nintendo consoles en spaar al heel lang Pokémon kaarten.
           Ik ruilde vroeger ook veel met vrienden en met klasgenoten op het schoolplein. 
           Mijn broertje, zus en vader hebben ook een flinke collectie aan Pokémon kaarten.</p>
 
-        </nav>
+        </div>
 
         <div class="vierplaatjes">
 
-        <img src="./images/plaatjesvoorsite/Speldjes.jpeg" alt="Speldjes">
-        <img src="./images/plaatjesvoorsite/Articuno.jpeg" alt="Articuno">
-        <img src="./images/plaatjesvoorsite/Binder.jpeg" alt="Binder">
-        <img src="./images/plaatjesvoorsite/Pikavangogh.jpeg" alt="Pikavangogh">
+        <img src="./images/plaatjesvoorsite/Speldjes.jpeg" alt="Speldjes van Pokémon die familie en ik over lange tijd gespaard heb">
+        <img src="./images/plaatjesvoorsite/Articuno.jpeg" alt="Pokémon kaart van Articuno">
+        <img src="./images/plaatjesvoorsite/Binder.jpeg" alt="Binder met mijn Pokémon kaarten">
+        <img src="./images/plaatjesvoorsite/Pikavangogh.jpeg" alt="Pokémon kaart van Pikachu, met een grijze vilthoed in Van Goghstijl">
 
         </div>
         
         <section class="Favokaarten">
 
-        <nav class="Kaartentitel">
+        <div class="Kaartentitel">
 
         <h3 id="kaarten">Pokémon kaarten</h3>
 
-        </nav>
+        </div>
 
       <div class="Pokemonkaartentekst">
 
@@ -99,13 +99,13 @@
 
       <div class="kaart">
 
-       <img src="./images/plaatjesvoorsite/Bubblemew.png" alt="Bubble Mew">
+       <img src="./images/plaatjesvoorsite/Bubblemew.png" alt="Pokémon kaart van shiny Mew in een bubbel">
 
-       <img src="./images/plaatjesvoorsite/Arceusgold.png" alt="Arceus Gold">
+       <img src="./images/plaatjesvoorsite/Arceusgold.png" alt="Pokémon kaart van Arceus EX, met gouden stijl">
   
-       <img src="./images/plaatjesvoorsite/MegaCharizardY.png" alt="Mega Charizard">
+       <img src="./images/plaatjesvoorsite/MegaCharizardY.png" alt="Pokémon kaart van Mega Charizard Y EX, in full art stijl ">
 
-       <img src="./images/plaatjesvoorsite/Tyranitar.png" alt="Tyranitar">
+       <img src="./images/plaatjesvoorsite/Tyranitar.png" alt="Pokémon kaart van Tyranitar">
 
     </div>
 
@@ -113,7 +113,7 @@
     
         <p>To be continued</p>
 
-        <h4 id="bronnen">Bronnen</h4>
+        <h2 id="bronnen">Bronnen</h2>
 
       <ul>
 
@@ -123,28 +123,48 @@
       
       </article>
       
-    </main>
+   
     <form action="https://api.web3forms.com/submit" method="POST">
   
   <fieldset>
-    <legend>Jouw berichtje</legend>
+    <legend>Laat hier een berichtje achter! :D</legend>
+
+    <input type="hidden" name="access_key" value="430d25cc-31d1-4518-a537-ccf59a959f87">
+
+    <label>Naam
+  <input type="text" name="name" required>
+  </label>
+
+  <label>Mail
+  <input type="email" name="email" required>
+  </label>
+
+  <label>Bericht
+  <textarea name="message" required></textarea>
+  </label>
+
   </fieldset>
 
   <fieldset>
     <legend>Even checken</legend>
-  </fieldset>
 
-<fieldset>
-  <input type="hidden" name="access_key" value="430d25cc-31d1-4518-a537-ccf59a959f87">
-  <input type="text" name="name" required>
-  <input type="email" name="email" required>
-  <textarea name="message" required></textarea>
+    <label><input type="checkbox" required>
+    Ik ga akkoord dat mijn gegevens worden opgeslagen en verstuurd
+    </label>
+  </fieldset>
+  
+  
   <button type="submit">Versturen</button>
-  </fieldset>
+  
 
-</form>
-    
+  </form>
+
+  
 
   <footer></footer>
+
+  </main>
+
   </body>
+  
 </html>

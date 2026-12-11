@@ -26,6 +26,12 @@ html {
 
   --background: light-dark(antiquewhite, #1A0129);
   --color: light-dark(black, white);
+  --caret: light-dark(green, purple);
+
+  --bg-invalid: light-dark(skyblue, #624a70);
+  --bg-valid: light-dark(honeydew, seagreen);
+  --highlight-invalid: light-dark(red, maroon);
+  --highlight-valid: light-dark(seagreen, lightgreen);
 }
 
 /**************************
@@ -60,12 +66,12 @@ font-size: 1.5em;
 text-align: center;
 }
 
-
-.pokemon-menu {
+.Hoofdmenu{
 
   background-image: url("../images/plaatjesvoorsite/Pokemonmenu.png");
   background-size: 100% 100%;
   background-repeat: no-repeat;
+  container-type: inline-size;
 
   width: 100%;
   max-width: 812px;
@@ -76,9 +82,10 @@ text-align: center;
   justify-content: center;
 
   margin: 0 auto;
+  
 }
 
-.pokemon-menu ul {
+.Hoofdmenu ul {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -86,21 +93,21 @@ text-align: center;
   text-align: left;
 }
 
-.pokemon-menu li {
+.Hoofdmenu li {
   margin: 0.7em 0;
   position: relative;
 
 }
 
-.pokemon-menu a {
+.Hoofdmenu a {
   color: black;
   text-decoration: none;
   font-size: clamp(12px, 3.45cqw, 28px);
   font-family: "Pokemon GB"
 }
 
-
-.pokemon-menu li:hover a::before {
+.Hoofdmenu li:hover a::before,
+.Hoofdmenu a:focus-visible::before {
   content: "";
   background-image: url("../images/plaatjesvoorsite/Pijl.png");
   background-size: contain;
@@ -114,6 +121,10 @@ text-align: center;
   margin-right: 10px;
   
 }
+
+
+
+
 
 .hobbytitel, .Kaartentitel {
   font-size: 1.3em;
@@ -137,6 +148,7 @@ text-align: center;
   letter-spacing: 1px;
   margin-bottom: 30px;
   font-size: clamp(16px, 1.5vw, 21px);
+  font-family: system-ui;
 
 }
 
@@ -246,10 +258,14 @@ padding: 20px;
 
 form {
  max-width: 30em;
+ margin-inline: auto;
+ font-family: system-ui;
 }
 
 label {
  display: grid;
+ gap: .25em;
+ margin-block-end: 1em;
 }
 
 label:has(input[type="checkbox"]) {
@@ -260,19 +276,23 @@ textarea {
  field-sizing: content;
  min-height: 10lh;
  padding:  1em;
- caret-color: White;
+ caret-color: var(--caret);
 }
 
 input, textarea {
  font: inherit;
- background-color: White;
+ background-color: white;
+ color: black;
+ caret-color:var(--caret);
+ border: 1px solid var(--highlight-invalid);
 }
 
 fieldset {
  border: none;
  padding: 1em;
- background: White;
+ background: var(--bg-invalid);
  margin-block-end: 1em;
+ color: var(--color)
 }
 
 legend {
@@ -287,10 +307,39 @@ input:valid:focus,
 textarea:valid:focus{
     outline: .2em solid var(--highlight-valid);
 }
+
 fieldset:valid {
     background: var(--bg-valid);
 }
 
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+input:focus,
+textarea:focus,
+button:focus {
+  outline: .2em solid var(--highlight-invalid);
+  outline-offset: .2em;
+}
+
+input:hover,
+textarea:hover,
+button:hover {
+  box-shadow: 0 0 0 .15em var(--highlight-invalid);
+}
+button {
+  font: inherit;
+  padding: .5em 1.5em;
+  border: none;
+  border-radius: .5em;
+  background: var(--highlight-invalid);
+  color: white;
+}
+
+form:valid button {
+  background: var(--highlight-valid);
+}
 
 
 

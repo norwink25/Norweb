@@ -1,6 +1,8 @@
 Logboek Norwin - Het web is voor iedereen - Blok 2
 
+Ik heb geleerd dat je via tabindex kan dirigeren welke elementen focus mogen krijgen bij een screenreader. Dit heb ik toegevoegd aan mijn twee hoofdstukken tot nu toe.
 
+Ik heb het formulier verder afgemaakt en de kleuren laten matchen met de light en darkmode. Het formulier werkt en ziet er voor nu prima uit. Ik wil dit nog wat meer stijl geven, bijvoorbeeld met Pokémon plaatjes.
 
 Aria-label kan gebruikt worden als onzichtbaar tekstlabel in code waarmee screenreaders kunnen voorlezen wat een knop of element zonder zichtbare tekst doet. Dit kan je gebruiken wanneer er bijvoorbeeld twee keer dezelfde titel gebruikt is.
 

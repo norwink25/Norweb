@@ -1,5 +1,9 @@
 Logboek Norwin - Het web is voor iedereen - Blok 2
 
+
+
+Ik ga meer achter de indeling van de site aan. Maak de padding gelijk. Maak de hoofdtitel wit. Doe de a11y checklist online om je site te testen op toegankelijkheid. Maak de form meer in je eigen Pokémon stijl.
+
 Ik heb geleerd dat je via tabindex kan dirigeren welke elementen focus mogen krijgen bij een screenreader. Dit heb ik toegevoegd aan mijn twee hoofdstukken tot nu toe.
 
 Ik heb het formulier verder afgemaakt en de kleuren laten matchen met de light en darkmode. Het formulier werkt en ziet er voor nu prima uit. Ik wil dit nog wat meer stijl geven, bijvoorbeeld met Pokémon plaatjes.

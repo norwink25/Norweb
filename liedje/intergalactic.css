@@ -1,0 +1,64 @@
+/* MARK: fonts */
+@font-face {
+  font-family: 'Seraphs';
+  src: url('font/SeraphsVF.woff2') format('woff2'), /* Modern Browsers */
+}
+/* MARK: items */
+
+body{
+  font-family: 'Seraphs';
+  text-align: center;
+  align-content: center;
+  word-spacing: 6px;
+
+}
+
+header{
+  margin-top: 5%;
+  margin-bottom: 3%;
+  font-size: 30px;
+
+}
+
+h1{
+  max-width: min-content;
+  margin: auto;
+  line-height: 55px;
+  margin-bottom: 2%;
+}
+
+.Intergalactic{
+
+  font-size: 90%;
+  letter-spacing: 9px;
+
+}
+
+.planetary{
+
+  font-style: bold;
+  font-size: 55px;
+  letter-spacing: 3px;
+
+}
+
+.another{
+
+
+}
+
+h2{
+
+  max-width: min-content;
+  margin: auto;
+  font-size: 50px;
+
+}
+.dimension{
+
+  font-size: 90%;
+  font-style: italic;
+  letter-spacing: 4px;
+
+
+}

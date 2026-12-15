@@ -1,6 +1,13 @@
 Logboek Norwin - Het web is voor iedereen - Blok 2
 
-
+1. Visual tension is de balans tussen twee verschillende elementen in een ontwerp. Het focus point is waar de aandacht het snelst naartoe gaat omdat het ruimte en aandacht opeist. Modular scale is een soort formule om te tekstgrootte automatisch te laten meeschalen en je dus gepriegel voorkomt. Centered is de tekst in het midden van de pagina zetten. Movable type is een oude druktechniek met fysieke letters op een soort blokjes. Dit was de voorganger van de px/pixel. Kerning is de ruimte tussen twee specifieke letters aanpassen zodat ze niet gek tegen elkaar aan plakken. Tracking is eigenlijk hetzelfde, maar dan voor een heel woord of een hele zin tegelijk. Leading is gewoon de regelafstand, dus hoeveel ruimte er tussen twee regels tekst zit. lush-left is wanneer de tekst links strak op één lijn staat en rechts gewoon afloopt.
+Flush-right is het tegenovergestelde, dus rechts strak op één lijn en links ongelijk.
+Justified is tekst die zowel links als rechts helemaal strak is uitgevuld, net als in een krant.
+Indent is de eerste regel van een alinea een stukje naar binnen laten springen om een nieuw stuk aan te geven.
+Outdent is precies andersom, waarbij die eerste regel juist een stukje naar links uitsteekt.
+Vijf soorten contrast zijn de vijf manieren om dingen in je ontwerp duidelijk van elkaar te laten verschillen, zoals met grootte, kleur of dikte.
+2. 40-60 is voor mij de ideale regellengte (measure) omdat ik in de uitleg heb gehoord dat dit een gebalanceerde measure is voor goed leesbare zinnen en lengte.
+3. Spacing omdat je daarmee goed de boodschap van een woord van overbrengen, bijvoorbeeld wanneer een woord snel gezegd wordt of langzaam. Dit kan je doen met line-spacing en word-spacing. Je kan een woord kort vormgeven of heel lang, wat voor lyrics goed van pas komt.
 
 Ik ga meer achter de indeling van de site aan. Maak de padding gelijk. Maak de hoofdtitel wit. Doe de a11y checklist online om je site te testen op toegankelijkheid. Maak de form meer in je eigen Pokémon stijl.
 

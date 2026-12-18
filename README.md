@@ -1,5 +1,7 @@
 Logboek Norwin - Het web is voor iedereen - Blok 2
 
+Ik heb nieuwe lyrics toegevoegd 
+
 1. Visual tension is de balans tussen twee verschillende elementen in een ontwerp. Het focus point is waar de aandacht het snelst naartoe gaat omdat het ruimte en aandacht opeist. Modular scale is een soort formule om te tekstgrootte automatisch te laten meeschalen en je dus gepriegel voorkomt. Centered is de tekst in het midden van de pagina zetten. Movable type is een oude druktechniek met fysieke letters op een soort blokjes. Dit was de voorganger van de px/pixel. Kerning is de ruimte tussen twee specifieke letters aanpassen zodat ze niet gek tegen elkaar aan plakken. Tracking is eigenlijk hetzelfde, maar dan voor een heel woord of een hele zin tegelijk. Leading is gewoon de regelafstand, dus hoeveel ruimte er tussen twee regels tekst zit. lush-left is wanneer de tekst links strak op één lijn staat en rechts gewoon afloopt.
 Flush-right is het tegenovergestelde, dus rechts strak op één lijn en links ongelijk.
 Justified is tekst die zowel links als rechts helemaal strak is uitgevuld, net als in een krant.

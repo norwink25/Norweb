@@ -5,26 +5,33 @@
 }
 /* MARK: items */
 
+main{
+  display: grid;
+}
 body{
+
   font-family: 'Seraphs';
   text-align: center;
   align-content: center;
   word-spacing: 6px;
-
+  background-color:aliceblue;
 }
 
 header{
   margin-top: 5%;
   margin-bottom: 3%;
-  font-size: 30px;
+  font-size: 2.4em;
+  letter-spacing: -2px;
 
 }
 
-h1{
-  max-width: min-content;
+p{
+  max-width: 30rem;
   margin: auto;
   line-height: 55px;
   margin-bottom: 2%;
+  font-size: 50px;
+  line-height: 1.7em;
 }
 
 .Intergalactic{
@@ -36,29 +43,160 @@ h1{
 
 .planetary{
 
-  font-style: bold;
+  font-weight: bold;
   font-size: 55px;
   letter-spacing: 3px;
+  
+}
+
+
+.Anotherdimension{
+  
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 
 }
 
 .another{
 
+  font-size: 1em;
+  font-weight: bold;
 
 }
 
-h2{
-
-  max-width: min-content;
-  margin: auto;
-  font-size: 50px;
-
-}
 .dimension{
 
-  font-size: 90%;
+  font-size: 85%;
   font-style: italic;
-  letter-spacing: 4px;
+  letter-spacing: 0.2em;
 
+
+}
+.Anotherdimension span:nth-child(4n) {
+  margin-bottom: 0.7em;
+}
+
+.verse1{
+  display: grid;
+  line-height: 2em;
+}
+
+.well{
+
+  font-size: 1.3em;
+  text-transform: capitalize;
+  font-weight: bold;
+
+}
+
+.now{
+
+  font-size: 1.3em;
+  text-transform: capitalize;
+  font-weight: bold;
+
+
+}
+
+.line1{
+
+  font-size: 1.2em;
+
+}
+
+.smile{
+
+  font-size: 1.5em;
+  font-style: oblique;
+
+
+}
+
+.while{
+
+  font-size: 1.4em;
+  font-style: italic;
+}
+.beyond{
+
+  letter-spacing: 1.1em;
+  padding-left: 1.2em;
+
+
+}
+.dial{
+
+  letter-spacing: 1.1em;
+  padding-left: 1.1em;
+  font-size: 1.4em;
+  font-weight: bold;
+  text-align: center;
+}
+
+.versatile{
+  font-size: 1.4em;
+}
+
+.ver{
+
+  display: inline-block;
+  rotate: -45deg;
+  margin-right: 0.2em;
+  translate: -0.2em 0;
+}
+
+
+.tile{
+
+  letter-spacing: 0.4em;
+  padding-left: 0.5em;
+
+  font-weight: bold;
+  display: inline-block;
+  translate: 0 -0.6em;
+
+}
+
+.line4{
+
+}
+
+.style{
+
+  font-size: 1.2em;
+  font-style: italic;
+}
+.profile{
+
+  font-size: 1.2em;
+}
+
+.oohchild{
+  font-size: 0.9em;
+  font-style: italic;
+
+}
+.hudsonriver{
+  font-size: 1.2em;
+}
+
+.op{
+
+  display: inline-block;
+  translate: 0 -0.3em;
+
+}
+
+.neer{
+
+  display: inline-block;
+  translate: 0 0.3em;
+}
+.marathon{
+
+}
+.mile{
+  font-size: 2em;
+  letter-spacing: 0.2em;
 
 }
